@@ -1,0 +1,11 @@
+node_modules/
+.env
+logs/
+
+# Optional scratch files we created earlier
+scratch_import.js
+check_db.js
+
+# OS generated files
+.DS_Store
+Thumbs.db
